@@ -3,6 +3,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 
+
 gsap.registerPlugin(ScrollTrigger);
 
 const AppShowcase = () => {
@@ -42,6 +43,7 @@ const AppShowcase = () => {
       );
     });
   }, []);
+  
 
   return (
     <div id="work" ref={sectionRef} className="app-showcase">
@@ -53,11 +55,15 @@ const AppShowcase = () => {
             </div>
             <div className="text-content">
               <h2>
-                On-Demand Rides Made Simple with a Powerful, User-Friendly App
-                called Ryde
+                <a 
+    href="https://www.kirshify.com" 
+    target="_blank" 
+    rel="noopener noreferrer"
+  >Kirshify.com </a> The All in One Agritech Platform Made for indian Farmers , User-Friendly Web Platform
+                
               </h2>
               <p className="text-white-50 md:text-xl">
-                An app built with React Native, Expo, & TailwindCSS for a fast,
+                An app built with React , Express, & TailwindCSS for a fast,
                 user-friendly experience.
               </p>
             </div>
@@ -71,14 +77,14 @@ const AppShowcase = () => {
                   alt="Library Management Platform"
                 />
               </div>
-              <h2>The Library Management Platform</h2>
+              <h2>The Event Management Platform</h2>
             </div>
 
             <div className="project" ref={ycDirectoryRef}>
               <div className="image-wrapper bg-[#FFE7EB]">
                 <img src="/images/project3.png" alt="YC Directory App" />
               </div>
-              <h2>YC Directory - A Startup Showcase App</h2>
+              <h2>Lyft</h2>
             </div>
           </div>
         </div>
